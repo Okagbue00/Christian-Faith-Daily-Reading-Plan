@@ -1,0 +1,37 @@
+.brand-logo { flex: none; }
+.panel hr { margin: 18px 0 6px; border-color: #e8e3d9; }
+.account-options { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.account-sent { display: grid; gap: 6px; margin-top: 12px; }
+
+.sign-in { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 100dvh; background: #fffefa; color: var(--ink); }
+.sign-in-art { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding: clamp(28px, 4.6vw, 64px); color: #fffdf7; background: linear-gradient(180deg, #101d2be0 0%, #111e2b66 45%, #101d2bd9 100%), url('/dawn.webp') 62% center / cover #25364a; }
+.sign-in-brand { display: flex; align-items: center; gap: 14px; font: 700 30px/1.1 var(--serif); }
+.sign-in-art blockquote { max-width: 520px; font: 500 clamp(26px, 2.9vw, 40px)/1.25 var(--serif); letter-spacing: -.02em; text-wrap: pretty; }
+.sign-in-art cite { display: block; margin-top: 14px; font: 600 15px/1.4 'DM Sans', sans-serif; letter-spacing: 0; color: #bfe3f9; }
+.sign-in-side { display: grid; place-items: center; padding: 40px clamp(22px, 5vw, 72px); }
+.sign-in-form { width: 100%; max-width: 400px; }
+.sign-in-form h1 { margin-bottom: 10px; font: 600 36px/1.15 var(--serif); letter-spacing: -.03em; }
+.sign-in-form p { color: var(--muted); font-size: 15px; line-height: 1.55; }
+.sign-in-form .account-form input { min-height: 48px; font-size: 16px; }
+.sign-in-form .primary, .sign-in-guest { width: 100%; min-height: 50px; border-radius: 9px; font-size: 16px; font-weight: 700; }
+.sign-in-form .primary { background: #1f4f74; color: white; }
+.sign-in-form .primary:hover { background: #286390; }
+.sign-in-guest { border: 1.5px solid #1f4f74; color: #1f4f74; background: #eaf6fd; }
+.sign-in-guest:hover { background: #d8eefb; }
+.sign-in-guest:disabled { opacity: .6; cursor: default; }
+.sign-in-form .account-switch { min-height: 44px; margin-top: 2px; color: #1f4f74; }
+.sign-in-form .account-error { margin-block: 10px; color: #952239; }
+.sign-in-or { display: flex; align-items: center; gap: 14px; margin-block: 12px 16px; }
+.sign-in-or::before, .sign-in-or::after { content: ''; flex: 1; height: 1px; background: #dcd8cf; }
+.sign-in-form .sign-in-note { margin-top: 10px; font-size: 14px; text-align: center; }
+.sign-in :is(button, input):focus-visible { outline: 2px solid #1f4f74; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .sign-in { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .sign-in-art { gap: 22px; padding: 24px 22px; }
+  .sign-in-art blockquote { font-size: 21px; }
+  .sign-in-art cite { margin-top: 6px; }
+  .sign-in-side { place-items: start center; padding: 28px 22px 40px; }
+  .sign-in-form h1 { font-size: 30px; }
+}
+
+.sign-in-wait { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 14px; color: #566178; font-size: 16px; }

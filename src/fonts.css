@@ -1,0 +1,5 @@
+@font-face { font-family: 'Hanken Grotesk:Regular'; src: url('/fonts/hanken-grotesk.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk:Medium'; src: url('/fonts/hanken-grotesk.woff2') format('woff2'); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk:SemiBold'; src: url('/fonts/hanken-grotesk.woff2') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Literata:Regular'; src: url('/fonts/literata.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Literata:Medium'; src: url('/fonts/literata.woff2') format('woff2'); font-style: normal; font-weight: 500; font-display: swap; }

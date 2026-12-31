@@ -1,0 +1,193 @@
+.yr {
+  --ink: #14213d; --muted: #566178; --paper: #f4f6f9; --line: #d8dee7; --gold: #f2b632; --gold-soft: #fbe6b3;
+  --old: #8a2245; --old-tint: #e3b5c3; --new: #2563a8; --new-tint: #afcbeb; --unread: #dde4ec;
+  --body: 'Hanken Grotesk:Regular', sans-serif; --medium: 'Hanken Grotesk:Medium', sans-serif;
+  --strong: 'Hanken Grotesk:SemiBold', sans-serif; --serif: 'Literata:Medium', Georgia, serif; --text: 'Literata:Regular', Georgia, serif;
+  min-height: 100dvh; background: var(--paper); color: var(--ink); font: 400 16px/25px var(--body);
+}
+.yr-shell { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.yr :is(button, a, input):focus-visible { outline: 2px solid #2563a8; outline-offset: 3px; }
+.yr h1:focus { outline: none; }
+.yr h1 { font: 500 30px/38px var(--serif); }
+.yr blockquote { font: 500 26px/36px var(--serif); text-wrap: pretty; }
+.yr-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.yr-muted { color: var(--muted); }
+.yr-small { font: 500 14px/20px var(--medium); color: var(--muted); }
+.yr-strong, .yr-behind, .yr-prompt h2 { font: 600 17px/24px var(--strong); }
+.yr-behind { color: var(--old); }
+.yr-link { font: 600 16px/24px var(--strong); text-decoration: underline; text-underline-offset: 3px; padding-block: 10px; text-align: left; }
+.yr-button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 10px 18px; border-radius: 12px; background: var(--ink); color: white; font: 600 17px/22px var(--strong); }
+.yr-button:hover { background: #243557; }
+.yr-outline { min-height: 48px; padding: 8px 22px; border: 1px solid var(--muted); border-radius: 12px; font: 600 17px/22px var(--strong); }
+.yr-outline:hover:not(:disabled) { background: white; }
+.yr-outline:disabled { opacity: .35; cursor: default; }
+.yr-alert { padding: 12px 24px; background: var(--gold-soft); text-align: center; }
+
+.yr-top { background: white; border-bottom: 1px solid var(--line); }
+.yr-top > div { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.yr-brand { display: inline-flex; align-items: center; gap: 10px; font: 400 22px/32px var(--text); }
+.yr-top nav { display: flex; gap: 36px; align-self: stretch; }
+.yr-top nav a { display: flex; align-items: center; border-block: 4px solid transparent; color: var(--muted); font: 600 17px/22px var(--strong); }
+.yr-top nav a:hover, .yr-top nav a[aria-current] { color: var(--ink); }
+.yr-top nav a[aria-current] { border-bottom-color: var(--gold); }
+.yr-tools { display: flex; align-items: center; gap: 12px; }
+.yr-reader .yr-top select { min-width: 0; max-width: 60%; min-height: 44px; padding: 6px 10px; border: 1px solid var(--muted); border-radius: 8px; background: white; }
+.yr-account { font-size: 14px; min-width: 116px; text-align: right; }
+
+.yr-band { background: var(--ink); color: white; padding-block: 40px; transition: background .3s, color .3s; --soft: #b9c4da; }
+.yr-band.done { background: var(--gold); color: var(--ink); --soft: var(--ink); }
+.yr-band-inner { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.yr-band p { color: var(--soft); }
+.yr-band h1 { font: 500 52px/60px var(--serif); }
+.yr-band h1 span { font: 400 22px/32px var(--text); color: var(--soft); }
+.yr-week { display: flex; gap: 14px; margin-top: 8px; }
+.yr-week button { display: grid; gap: 6px; justify-items: center; min-width: 44px; font: 500 12px/16px var(--medium); color: var(--soft); }
+.yr-week span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid transparent; font-size: 14px; }
+.yr-week .missed span { border: 1px dashed currentColor; }
+.yr-week .grace span { background: #bfe3f9; color: var(--ink); }
+.yr-week .done span { background: var(--gold); color: var(--ink); }
+.yr-band.done .yr-week .grace span { background: #bfe3f9; color: var(--ink); }
+.yr-week .done span { background: var(--ink); color: var(--gold); }
+.yr-week [aria-current] span { box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px white; }
+.yr-band.done .yr-week [aria-current] span { box-shadow: 0 0 0 2px var(--gold), 0 0 0 4px var(--ink); }
+
+.yr-columns { display: grid; grid-template-columns: minmax(0, 620fr) minmax(0, 420fr); gap: 48px 80px; padding-block: 48px 64px; align-items: start; }
+.yr-columns > section > h2:first-child:not([class]) { font: 500 30px/38px var(--serif); }
+.yr-columns aside { display: grid; gap: 36px; }
+.yr-columns aside blockquote { margin-block: 10px; }
+.yr-row { position: relative; display: flex; align-items: center; gap: 14px; min-height: 68px; border-bottom: 1px solid var(--line); }
+.yr-row-text { flex: 1; min-width: 0; display: grid; gap: 2px; padding-block: 11px; text-align: left; }
+.yr-row-text strong { font: 600 17px/22px var(--strong); }
+.yr-row-text small { font: 500 14px/20px var(--medium); color: var(--muted); }
+.yr-row-text:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.yr-row.ribbon { min-height: 84px; padding-left: 28px; }
+.yr-row.ribbon::before { content: ''; position: absolute; left: 0; top: 19px; width: 14px; height: 46px; background: var(--ribbon); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%); }
+.yr-row.old { --ribbon: var(--old); } .yr-row.new { --ribbon: var(--new); } .yr-row.devotional { --ribbon: var(--gold); }
+.yr-check { position: relative; display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
+.yr-check input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.yr-check span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--muted); background: white; transition: background .15s, border-color .15s; }
+.yr-check svg { opacity: 0; }
+.yr-check input:checked + span { background: var(--gold); border-color: var(--gold); }
+.yr-check input:checked + span svg { opacity: 1; }
+.yr-check input:focus-visible + span { outline: 2px solid #2563a8; outline-offset: 3px; }
+.yr-columns section > .yr-button { margin-top: 28px; }
+.yr-next { display: flex; align-items: center; gap: 16px; padding-top: 20px; }
+.yr-next > strong { flex: 1; }
+.yr-prompt { display: grid; gap: 12px; padding: 24px; background: var(--gold-soft); }
+.yr-prompt .yr-link { justify-self: start; }
+.yr-prompt blockquote { font: 400 22px/32px var(--text); }
+.yr-block { margin-bottom: 28px; }
+
+.yr-month { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
+.yr-steps { display: flex; align-items: center; gap: 8px; }
+.yr-steps .yr-link { padding-inline: 8px; }
+.yr-steps .yr-outline { padding: 0; width: 48px; font-size: 24px; }
+.yr-calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 4px; padding: 16px; border-radius: 16px; background: white; }
+.yr-calendar > span { padding-bottom: 6px; text-align: center; font: 500 14px/20px var(--medium); color: var(--muted); }
+.yr-calendar button { position: relative; display: grid; justify-items: center; align-content: start; gap: 2px; height: 66px; font: 600 17px/22px var(--strong); }
+.yr-calendar button > span { position: relative; z-index: 1; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 2px solid transparent; }
+.yr-calendar button::before { content: ''; position: absolute; top: 0; left: 50%; right: 50%; height: 42px; background: var(--gold-soft); }
+.yr-calendar .joins-back::before { left: 0; }
+.yr-calendar .joins-on::before { right: 0; }
+.yr-calendar .read > span { background: var(--gold); }
+.yr-calendar .grace > span { background: #bfe3f9; }
+.yr-calendar .today > span { border-color: var(--ink); }
+.yr-calendar button:hover:not(:disabled) > span { border-color: var(--muted); }
+.yr-calendar button[aria-pressed='true'] > span { border-color: var(--ink); box-shadow: 0 0 0 3px white, 0 0 0 5px var(--ink); }
+.yr-calendar button:disabled { color: var(--muted); opacity: .6; cursor: default; }
+.yr-calendar small { display: grid; place-items: center; height: 16px; color: var(--ink); }
+.yr-calendar small i { width: 7px; height: 7px; border-radius: 50%; background: var(--old); }
+.yr-locked { flex: 1; display: flex; align-items: center; gap: 8px; color: var(--muted); font: 600 16px/24px var(--strong); }
+.yr-week button:disabled { cursor: default; opacity: .75; }
+.yr-day > h2:first-child { font: 500 26px/34px var(--serif); }
+.yr-day .yr-block { margin: 36px 0 0; }
+
+.yr-devotional { max-width: 720px; padding-block: 48px 64px; }
+.yr-devotional h1 { margin: 2px 0 22px; font: 500 52px/60px var(--serif); }
+.yr-devotional section { margin-top: 34px; }
+.yr-devotional .yr-prompt { margin-top: 0; padding: 26px 30px 16px; }
+.yr-devotional .yr-prompt blockquote { font: 500 27px/39px var(--serif); }
+.yr-devotional h2 { font: 600 17px/24px var(--strong); color: var(--old); }
+.yr-devotional h3 { margin: 4px 0 8px; font: 500 27px/36px var(--serif); }
+.yr-devotional h2 + .yr-serif { margin-top: 8px; }
+.yr-serif, .yr-verse { font: 400 18px/31px var(--text); }
+
+.yr-progress { padding-block: 48px 64px; }
+.yr-progress section { margin-top: 32px; }
+.yr-progress .old { --key: var(--old); --tint: var(--old-tint); } .yr-progress .new { --key: var(--new); --tint: var(--new-tint); max-width: 820px; }
+.yr-shelf-label { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.yr-shelf-label h2 { font: 600 17px/22px var(--strong); color: var(--key); }
+.yr-shelf-label span { font: 500 14px/20px var(--medium); color: var(--muted); }
+.yr-shelf { display: flex; flex-wrap: wrap; row-gap: 10px; column-gap: 2px; }
+.yr-shelf li { height: 150px; min-width: 0; border-bottom: 2px solid var(--ink); }
+.yr-shelf button { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 2px 2px 0 0; background: var(--unread); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; }
+.yr-shelf button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.yr-shelf [aria-expanded='true'] { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 1; }
+.yr-shelf i { position: absolute; inset: auto 0 0; background: var(--tint); }
+.yr-shelf span { position: relative; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font: 500 12px/16px var(--medium); }
+.yr-shelf .finished button { background: var(--key); color: white; }
+
+.yr-facts { display: flex; flex-wrap: wrap; gap: 20px 44px; margin: 18px 0 20px; }
+.yr-facts div { display: flex; flex-direction: column-reverse; }
+.yr-facts dt { font: 500 14px/20px var(--medium); color: var(--muted); }
+.yr-facts dd { margin: 0; font: 500 30px/38px var(--serif); }
+.yr-share { display: block; width: 100%; height: 10px; margin-bottom: 20px; appearance: none; border: 0; border-radius: 5px; overflow: hidden; background: var(--unread); }
+.yr-share::-webkit-progress-bar { background: var(--unread); }
+.yr-share::-webkit-progress-value { background: var(--gold); }
+.yr-share::-moz-progress-bar { background: var(--gold); }
+.yr-book { margin-top: 18px; padding: 20px 24px 12px; background: white; border-top: 4px solid var(--key); scroll-margin: 16px; }
+.yr-book h3 { font: 500 26px/34px var(--serif); }
+.yr-book ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; margin: 14px 0 4px; padding: 0; list-style: none; }
+.yr-book li a { display: grid; place-items: center; height: 46px; border: 1px solid #7d889c; border-radius: 8px; font: 600 16px/22px var(--strong); }
+.yr-book li a:hover { background: var(--paper); }
+.yr-book li .read { background: var(--key); border-color: var(--key); color: white; }
+
+.book-finished { position: fixed; z-index: 20; left: 50%; bottom: 24px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; width: max-content; max-width: calc(100vw - 32px); padding: 12px 10px 12px 18px; border-radius: 12px; background: #f2b632; color: #14213d; box-shadow: 0 10px 30px #14213d40; font: 400 16px/24px 'Hanken Grotesk:Regular', sans-serif; }
+.book-finished p { margin: 0; color: inherit; }
+.book-finished button { display: grid; place-items: center; flex: none; width: 44px; height: 44px; }
+
+.yr-reader { background: white; }
+.yr-reader main { display: grid; grid-template-columns: 220px minmax(0, 660px); gap: 80px; padding-block: 48px 72px; align-items: start; }
+.yr-reader nav { display: grid; gap: 4px; position: sticky; top: 24px; }
+.yr-reader nav button { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 11px 12px; border-radius: 8px; text-align: left; }
+.yr-reader nav button:hover { background: var(--paper); }
+.yr-reader nav [aria-current] { background: var(--unread); font-family: var(--strong); font-weight: 600; }
+.yr-reader h1 { font: 500 52px/60px var(--serif); margin-bottom: 16px; }
+.yr-verse { margin-bottom: 14px; white-space: pre-line; }
+.yr-verse sup { margin-right: 8px; font: 600 13px/1 var(--strong); color: var(--new); }
+.yr-reader article :is(.yr-button, .yr-outline) { margin-top: 20px; }
+.yr-credit { margin-top: 20px; font-size: 14px; line-height: 20px; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .yr-shell { width: calc(100% - 40px); }
+  .yr-top > div { flex-wrap: wrap; gap: 0 16px; padding-top: 10px; }
+  .yr-top nav { order: 3; width: 100%; justify-content: space-between; gap: 8px; }
+  .yr-top nav a { min-height: 44px; font-size: 15px; }
+  .yr-reader .yr-top > div { padding-top: 0; }
+  .yr-band { padding-block: 24px; }
+  .yr-band-inner { flex-direction: column; align-items: stretch; gap: 16px; }
+  .yr-week { justify-content: space-between; gap: 0; }
+  .yr-columns { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 28px 48px; }
+  .yr blockquote { font-size: 22px; line-height: 32px; }
+  .yr-calendar { padding: 14px 6px; }
+  .yr-calendar button { height: 60px; }
+  .yr-account { min-width: 0; }
+  .yr-tools { gap: 4px; }
+  .yr-devotional h1, .yr-reader h1 { font-size: 36px; line-height: 44px; }
+  .yr-progress, .yr-devotional { padding-block: 28px 48px; }
+  .yr-devotional .yr-prompt { padding: 20px 20px 10px; }
+  .yr-devotional .yr-prompt blockquote { font-size: 22px; line-height: 33px; }
+  .yr-shelf li { height: 120px; }
+  .yr-reader main { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-block: 24px 48px; }
+  .yr-reader nav { position: static; display: flex; gap: 6px; overflow-x: auto; }
+  .yr-reader nav h2 { display: none; }
+  .yr-reader nav button { white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .yr * { transition: none; } }
+.yr-shelf li { flex: 0 1 auto; }
+.yr-devotional .bible-mark { margin-top: 32px; }
+.yr-done { display: flex; align-items: center; gap: 8px; min-height: 48px; margin-top: 32px; font: 600 17px/22px var(--strong); color: #45613a; }
+
+.yr-ending { max-width: 520px; }
+.yr-ending .yr-prompt { margin-top: 0; }
+@media (max-width: 350px) { .yr-week button { min-width: 0; } }

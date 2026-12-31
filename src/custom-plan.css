@@ -1,0 +1,50 @@
+.plan-card.old { --art-dark: #55242f; --art-light: #7c4450; --art-ink: #f1cfc0; --category: #84404d; }
+.plan-card.custom { --art-dark: #1c454b; --art-light: #356a70; --art-ink: #cdeae3; --category: #2a6166; }
+.plan-card.proverbs { --art-dark: #5a4018; --art-light: #86652c; --art-ink: #f6dfa8; --category: #7a581c; }
+.panel .plan-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+
+.custom-page main { padding-block: 40px 140px; }
+.custom-page h1 { margin-bottom: 4px; }
+.custom-basics { display: flex; flex-wrap: wrap; gap: 20px 32px; margin-top: 26px; }
+.custom-basics label, .custom-basics > div { display: grid; gap: 6px; font: 500 14px/20px var(--medium); color: var(--muted); }
+.custom-basics label { flex: 1 1 260px; max-width: 420px; }
+.custom-basics input { min-height: 50px; padding: 10px 14px; border: 1px solid var(--muted); border-radius: 8px; background: white; color: var(--ink); font: 400 17px/24px var(--body); }
+.custom-step { display: flex; align-items: center; width: max-content; border: 1px solid var(--muted); border-radius: 8px; background: white; color: var(--ink); }
+.custom-step button { width: 50px; height: 48px; font-size: 22px; }
+.custom-step button:disabled { opacity: .3; cursor: default; }
+.custom-step output { min-width: 32px; text-align: center; font: 600 18px/24px var(--strong); }
+.custom-picks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 24px; }
+.custom-picks span { margin-right: 4px; font: 500 14px/20px var(--medium); color: var(--muted); }
+.custom-picks button { min-height: 44px; padding: 8px 16px; border: 1px solid #a3adbd; border-radius: 22px; background: white; font: 600 15px/22px var(--strong); }
+.custom-picks button:hover { border-color: var(--ink); }
+.custom-picks .custom-clear { border-color: transparent; background: none; text-decoration: underline; text-underline-offset: 3px; }
+.custom-page section { margin-top: 32px; }
+.custom-page section h2 { font: 500 24px/32px var(--serif); margin-bottom: 8px; }
+.custom-page section ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; gap: 0 28px; }
+.custom-page li.open { grid-column: 1 / -1; padding-bottom: 16px; }
+.custom-page li { border-bottom: 1px solid var(--line); }
+.custom-book { display: flex; align-items: center; gap: 8px; min-height: 58px; }
+.custom-book > button { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; min-height: 48px; padding-block: 12px; text-align: left; }
+.custom-book strong { font: 600 17px/22px var(--strong); }
+.custom-book small { font: 500 14px/20px var(--medium); color: var(--muted); }
+.custom-book i { margin-left: auto; font-style: normal; font-size: 12px; color: var(--muted); }
+.custom-page .yr-check .some { background: var(--gold-soft); border-color: #a87400; }
+.custom-page .yr-check .some svg { display: none; }
+.custom-page .yr-check .some::after { content: ''; width: 12px; height: 3px; border-radius: 2px; background: var(--ink); }
+.custom-chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
+.custom-chapters button { height: 46px; border: 1px solid #7d889c; border-radius: 8px; background: white; font: 600 16px/22px var(--strong); }
+.custom-chapters [aria-pressed='true'] { background: var(--gold); border-color: var(--gold); }
+.custom-bar { position: sticky; bottom: 0; background: white; border-top: 1px solid var(--line); }
+.custom-bar > div { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 84px; }
+.custom-bar p { display: grid; }
+.custom-bar strong { font: 600 18px/26px var(--strong); }
+.custom-bar small { font: 500 14px/20px var(--medium); color: var(--muted); }
+.custom-bar .yr-button { width: auto; min-width: 180px; }
+.custom-bar .yr-button:disabled { opacity: .4; cursor: default; }
+@media (max-width: 860px) { .custom-page section ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .custom-page main { padding-top: 24px; } }
+@media (max-width: 580px) {
+  .custom-page section ul { grid-template-columns: minmax(0, 1fr); }
+  .custom-bar > div { gap: 12px; }
+  .custom-bar .yr-button { min-width: 0; padding-inline: 16px; font-size: 16px; }
+}
+.plan-card h3, .panel h2 { overflow-wrap: anywhere; }
